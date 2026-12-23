@@ -1,0 +1,102 @@
+\documentclass[fleqn]{article}
+
+\usepackage{brochure-venturis}
+
+\begin{document}
+
+\def\wTWR{t\kern-.05em\raisebox{.1ex}{\fontsize{70}{0}\selectfont
+    \textsc{W}}\kern-0.1667em\raisebox{-.5ex}{R}}
+
+\noindent\begin{tabular}{
+  @{}%	                   flush left margin
+  b{.35\columnwidth}%	   logo
+  @{\hspace{.03\columnwidth}}%        gap
+  >{\huge\centering\color{DarkBlue}}p{.62\columnwidth}%	   headline
+  @{}%                     flush right margin
+}
+  \raisebox{-55pt}{%
+    \fontsize{80}{0}\selectfont\color{DarkGreen}\bfseries \wTWR}
+&
+this Week Review\\[4pt]\hrule\vspace*{7pt} 
+Week 53, 2026 \par\vspace{8pt}\hrule height3pt
+  \par\bigskip
+  \fontsize{16}{18}\selectfont\itshape
+  Oscar Cassetti \linebreak
+\end{tabular}
+
+
+\noindent\begin{tabular}{@{}
+                         p{.38\columnwidth}%		blurb
+		         @{\hspace{.04\columnwidth}}% 	gap
+		         p{.58\columnwidth}%		quotes
+		         @{}%			implicit margin
+}
+\sffamily\lite\fontsize{16}{18}\selectfont\raggedright 
+Paragraph 1 overview \\
+line 2 overview.
+\par\medskip
+Paragraph 2 overview 
+
+\small\rightskip=0pt
+\subsection*{\sffamily KPIs}
+
+\begin{center}
+    \begin{tabular}{|l|r|}
+      \hline
+      KPI & Value \\
+      \hline
+      Metric 1  &  value \\
+      Metric 2 & value \\
+      Metric 3 & value \\
+      \hline
+    \end{tabular}
+\end{center}
+
+\par\medskip
+Blurbs 
+\quoted{Quote goes here}
+\par\bigskip
+%\vbox to7pc{\hrule\hbox to\hsize{\vrule height7pc\hfill\vrule}\hrule}
+\begingroup
+  \setlength{\fboxsep}{3pt}\noindent
+  \fbox{\vbox to8pc{\hsize=.38\columnwidth
+    \advance\hsize by-2\fboxsep\advance\hsize by-2\fboxrule
+    \null\vfill\normalsize\centering
+    box line 1
+    \par\medskip\footnotesize\tabcolsep1mm
+    \begin{tabular}{p{.4\hsize}p{.55\hsize}}
+        table & data \\
+    \end{tabular}
+    \par\medskip
+    box line 2
+    \vfill}}
+\endgroup
+&\large
+% front RH blurb
+\lettrine[lines=3]{S}{t}{a}{r}{t} 
+line 1 \newline 
+line 2 \newline 
+line 3 \newline
+
+\begin{itemize}[noitemsep]
+
+\item Item 1
+
+\item Item 2
+
+\item Item 3
+
+\end{itemize}
+
+\includegraphics[width=.58\columnwidth]{electromagnetic_wave}
+
+\bigskip
+If you're convinced, or if you are not, get in touch with your nearest
+supplier, or contact your local User Group (see addresses in panel).
+They will be happy to discuss your requirements. You're also very
+welcome to come to any of the User Group events and meet other users.
+
+\end{tabular}
+
+
+\end{document}

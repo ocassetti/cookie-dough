@@ -1,0 +1,9 @@
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex(busy)
+*.pdf

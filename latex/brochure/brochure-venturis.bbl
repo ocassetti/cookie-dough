@@ -1,0 +1,202 @@
+\begin{thebibliography}{}
+
+\bibitem [\protect \citeauthoryear {%
+Flynn%
+}{%
+Flynn%
+}{%
+{\protect \APACyear {2005}}%
+}]{%
+beginguide}
+\APACinsertmetastar {%
+beginguide}%
+\begin{APACrefauthors}%
+Flynn, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2005}.
+\newblock
+\APACrefbtitle {Formatting Information --- a Beginner's Guide to {\LaTeXe}}
+  {Formatting information --- a beginner's guide to {\LaTeXe}}\
+  (\PrintOrdinal{3.6}\ \BEd).
+\newblock
+\APACaddressPublisher{\texttt{http://www.ctan.org/tex-archive/info/beginlatex/}}{Silmaril
+  Consultants}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Goossens%
+\ \BBA {} Rahtz%
+}{%
+Goossens%
+\ \BBA {} Rahtz%
+}{%
+{\protect \APACyear {1999}}%
+}]{%
+web}
+\APACinsertmetastar {%
+web}%
+\begin{APACrefauthors}%
+Goossens, M.%
+\BCBT {}\ \BBA {} Rahtz, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{1999}.
+\newblock
+\APACrefbtitle {The {\LaTeX} {Web} companion} {The {\LaTeX} {Web} companion}.
+\newblock
+\APACaddressPublisher{Reading, MA}{Addison-Wesley Longman}.
+\newblock
+\APACrefnote{With Eitan M. Gurari and Ross Moore and Robert S. Sutor.}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Goossens%
+, Rahtz%
+\BCBL {}\ \BBA {} Mittelbach%
+}{%
+Goossens%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1997}}%
+}]{%
+graphics}
+\APACinsertmetastar {%
+graphics}%
+\begin{APACrefauthors}%
+Goossens, M.%
+, Rahtz, S.%
+\BCBL {}\ \BBA {} Mittelbach, F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{1997}.
+\newblock
+\APACrefbtitle {The {\LaTeX} Graphics Companion} {The {\LaTeX} graphics
+  companion}.
+\newblock
+\APACaddressPublisher{Reading, MA}{Addison-Wesley}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Knuth%
+}{%
+Knuth%
+}{%
+{\protect \APACyear {1986}}%
+}]{%
+texbook}
+\APACinsertmetastar {%
+texbook}%
+\begin{APACrefauthors}%
+Knuth, D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{1986}.
+\newblock
+\APACrefbtitle {The {\TeX book}} {The {\TeX book}}.
+\newblock
+\APACaddressPublisher{Reading, MA}{Addison-Wesley}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+0-201-52983-1}{%
+0-201-52983-1}{%
+{\protect \APACyear {1994}}%
+}]{%
+latexbook}
+\APACinsertmetastar {%
+latexbook}%
+\begin{APACrefauthors}%
+Lamport, L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{1994}.
+\newblock
+\APACrefbtitle {{\LaTeX, a document preparation system}} {{\LaTeX, a document
+  preparation system}}\ (\PrintOrdinal{2nd}\ \BEd).
+\newblock
+\APACaddressPublisher{Reading, MA}{Addison-Wesley}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+0-201-36299-6}{%
+0-201-36299-6}{%
+{\protect \APACyear {1994}}%
+}]{%
+companion}
+\APACinsertmetastar {%
+companion}%
+\begin{APACrefauthors}%
+Mittelbach, F.%
+, Goossens, M.%
+, Braams, J.%
+, Carlisle, D.%
+\BCBL {}\ \BBA {} Rowley, C.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{1994}.
+\newblock
+\APACrefbtitle {{The \LaTeX\ Companion}} {{The \LaTeX\ Companion}}\
+  (\PrintOrdinal{2nd}\ \BEd).
+\newblock
+\APACaddressPublisher{Reading, MA}{Addison-Wesley}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Oetiker%
+, Partl%
+, Hyna%
+\BCBL {}\ \BBA {} Schlegl%
+}{%
+Oetiker%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1999}}%
+}]{%
+lshort}
+\APACinsertmetastar {%
+lshort}%
+\begin{APACrefauthors}%
+Oetiker, T.%
+, Partl, H.%
+, Hyna, I.%
+\BCBL {}\ \BBA {} Schlegl, E.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1999}{Apr}{}.
+\newblock
+\APACrefbtitle {The (Not So) Short Introduction to {\LaTeXe}} {The (not so)
+  short introduction to {\LaTeXe}}\ \APACbVolEdTR{}{\BTR{}\ \BNUM~3.7}.
+\newblock
+\APACaddressInstitution{\texttt{http://www.ctan.org/}}{Comprehensive {\TeX}
+  Archive Network}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Patashnik%
+}{%
+Patashnik%
+}{%
+{\protect \APACyear {1988}}%
+}]{%
+bibtex}
+\APACinsertmetastar {%
+bibtex}%
+\begin{APACrefauthors}%
+Patashnik, O.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1988}{Feb}{}.
+\newblock
+\APACrefbtitle {{BIB\TeX ing}} {{BIB\TeX ing}}\ \APACbVolEdTR{}{\BTR{}}.
+\newblock
+\APACaddressInstitution{Portland, OR}{\TeX\ Users Group}.
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}
