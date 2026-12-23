@@ -1,0 +1,96 @@
+\documentclass[twocolumn, letterpaper]{scrartcl}
+
+
+\usepackage{lipsum}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[tmargin=0.5in,bmargin=0.5in, lmargin=0.5in, rmargin=0.5in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Following line defines the Triton Green color (RGB = 4,106,56)
+\definecolor{blue}{RGB}{6,69,179}
+
+% Set colors for hyperlinks
+\hypersetup{
+  linkcolor  = blue,
+  citecolor  = blue,
+  urlcolor   = blue,
+  colorlinks = true,
+}
+\usepackage{breakurl}
+% Default: numerical citations
+%\usepackage[numbers]{natbib}
+
+% Uncomment this lines for superscript citations instead
+\usepackage[super]{natbib}
+
+% Uncomment these lines for author-year citations instead
+%\usepackage[round]{natbib}
+%\let\cite\citep
+
+\pagestyle{empty} % Removes headers and footers, freeing up some real estate
+
+\titlehead{
+\noindent
+\raisebox{\dimexpr.8\baselineskip-\height}{\includegraphics[height=1in]{hazel-z-FocSgUZ10JM-unsplash.png}}
+\begin{tabular}[t]{@{}l}
+  	\hspace{0.25in}\large \textbf{REPORT TITLE \docID} \\
+\end{tabular}
+\hfill
+\hrule
+}
+
+\newcommand{\blurb}{
+	\begin{footnotesize}
+	\vspace{0.1in}\hrule\vspace{0.1in} 
+    This document was created on {\createdOn} and last updated on {\today}.
+    Source files are  at \href{https://example.com}{lll}.
+	\vspace{0.1in}\hrule\vspace{0.1in}
+    Published by \ldots 
+\vspace{0.1in}\hrule\vspace{0.1in}
+    \end{footnotesize}
+}
+
+
+\newcommand\docID{DOC ID}
+\newcommand\createdOn{DATE HERE}
+
+\begin{document}
+    \title{\color{blue} Title\\ \textit{sub} }
+    \author{First Author and Second Author}
+    \date{}
+
+	\maketitle
+
+	\blurb
+
+	\lipsum[1]
+	
+	
+	\begin{figure}[tbp]
+		\includegraphics[width=\linewidth]{google-deepmind-RO_I_35SX7c-unsplash}
+		\caption{Something about the first image \label{fig:a}}
+		\vspace{0.1in}
+		\includegraphics[width=\linewidth]{google-deepmind-BMn5Z-MGv5c-unsplash.png}
+		\caption{something about the second image. \label{fig:b}}
+	\end{figure}	
+    
+    \section*{First Section}
+    	Have a look at thethingy in Fig. \ref{fig:a}. \textit{caca}.
+   
+    	Example of a citation 
+    
+    	\lipsum[1]
+        
+    \section*{Second Section}
+
+	\lipsum[2]
+    
+    \subsection*{Subsection}
+    \lipsum[3-6]
+
+
+\end{document}
