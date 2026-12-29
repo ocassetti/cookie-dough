@@ -1,0 +1,32 @@
+\documentclass[12pt]{report}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\begin{document}
+\maketitle
+\tableofcontents
+\clearpage
+\chapter{Introduction}
+\label{chap:intro}
+Introduce the report.
+\section{Background}
+\label{sec:background}
+Provide background.
+\clearpage
+\chapter{Methodology}
+\label{chap:method}
+Describe methods.
+\clearpage
+\chapter{Results}
+\label{chap:results}
+Present results.
+\clearpage
+\chapter{Conclusion}
+\label{chap:conclusion}
+Conclude the report.
+\bibliographystyle{plain}
+\bibliography{ref}
+\end{document}

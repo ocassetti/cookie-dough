@@ -1,0 +1,21 @@
+\documentclass{article}
+\usepackage{listings}
+\usepackage{xcolor}
+\lstset{
+  language=Python,
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{blue},
+  commentstyle=\color{gray},
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  frame=single,
+  breaklines=true,
+  captionpos=b,
+}
+\begin{document}
+\section{Code Example}
+\begin{lstlisting}[caption={Simple Python loop}, label={lst:loop}]
+for i in range(5):
+    print(i)
+\end{lstlisting}
+\end{document}
